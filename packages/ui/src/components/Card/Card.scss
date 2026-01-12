@@ -1,0 +1,80 @@
+/**
+ * Card Component Styles
+ * 
+ * Implements a flexible card container with optional hover effects.
+ */
+
+@import '../../styles/index.scss';
+
+.card {
+  // Base styles
+  background-color: $color-background;
+  border: 1px solid $color-border;
+  border-radius: $border-radius-lg;
+  transition: all $transition-normal;
+  overflow: hidden;
+
+  // Hoverable variant
+  &--hoverable {
+    cursor: pointer;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: $shadow-lg;
+      border-color: darken($color-border, 5%);
+    }
+  }
+
+  // Padding variants
+  &--padding-none {
+    .card__content {
+      padding: 0;
+    }
+  }
+
+  &--padding-sm {
+    .card__content {
+      padding: $spacing-sm;
+    }
+  }
+
+  &--padding-md {
+    .card__content {
+      padding: $spacing-lg;
+    }
+  }
+
+  &--padding-lg {
+    .card__content {
+      padding: $spacing-xl;
+    }
+  }
+}
+
+.card__header {
+  padding: $spacing-lg;
+  border-bottom: 1px solid $color-border;
+}
+
+.card__title {
+  margin: 0;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.card__subtitle {
+  margin: $spacing-xs 0 0;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.card__content {
+  // Padding is controlled by card--padding-* modifiers
+}
+
+.card__footer {
+  padding: $spacing-lg;
+  border-top: 1px solid $color-border;
+  background-color: $color-background-secondary;
+}

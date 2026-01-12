@@ -1,0 +1,42 @@
+/**
+ * Global Styles
+ * 
+ * Base styles and CSS reset for the web application.
+ */
+
+@import '@repo/ui/styles';
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: $font-family;
+  color: $color-text-primary;
+  background-color: $color-background;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacing-lg;
+}
+
+.page {
+  min-height: 100vh;
+  padding: $spacing-xl 0;
+}
+
+.section {
+  margin-bottom: $spacing-xl;
+}

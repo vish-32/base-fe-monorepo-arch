@@ -1,0 +1,83 @@
+/**
+ * Input Component Styles
+ * 
+ * Implements accessible form input styling with focus and error states.
+ */
+
+@import '../../styles/index.scss';
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+
+  &--full-width {
+    width: 100%;
+  }
+}
+
+.input {
+  // Base styles
+  width: 100%;
+  padding: $spacing-sm $spacing-md;
+  font-family: $font-family;
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  background-color: $color-background;
+  border: 1px solid $color-border;
+  border-radius: $border-radius-md;
+  transition: all $transition-fast;
+
+  // Placeholder
+  &::placeholder {
+    color: $color-text-disabled;
+  }
+
+  // Focus state
+  &:focus {
+    outline: none;
+    border-color: $color-primary;
+    box-shadow: 0 0 0 3px rgba(0, 112, 243, 0.1);
+  }
+
+  // Hover state
+  &:hover:not(:disabled) {
+    border-color: darken($color-border, 10%);
+  }
+
+  // Disabled state
+  &:disabled {
+    background-color: $color-background-secondary;
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+
+  // Error state
+  &--error {
+    border-color: $color-danger;
+
+    &:focus {
+      border-color: $color-danger;
+      box-shadow: 0 0 0 3px rgba(238, 0, 0, 0.1);
+    }
+  }
+}
+
+.input__label {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  margin-bottom: $spacing-xs;
+}
+
+.input__error {
+  font-size: $font-size-sm;
+  color: $color-danger;
+  margin-top: $spacing-xs;
+}
+
+.input__helper {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  margin-top: $spacing-xs;
+}
