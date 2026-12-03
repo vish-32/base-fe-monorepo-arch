@@ -31,6 +31,11 @@ Both applications use shared components from `@repo/ui` (Button, Input, Card) an
 ![Admin App](assets/admin-app-sample.png)
 *Admin interface built with the same shared components, different use case*
 
+
+
+
+
+
 ## Project Structure
 
 ```
